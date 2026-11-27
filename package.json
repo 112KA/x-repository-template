@@ -21,7 +21,8 @@
     "build:x3": "pnpm x3 build",
     "build": "pnpm -r -F @112ka/x -F @112ka/x3 build",
     "testAll": "pnpm -r test",
-    "postinstall": "pnpm build"
+    "postinstall": "pnpm build",
+    "prepare": "vp config"
   },
   "devDependencies": {
     "@tsconfig/recommended": "1.0.14",

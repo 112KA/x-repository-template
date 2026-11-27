@@ -22,15 +22,16 @@ catalog:
   eslint-plugin-tailwindcss: 4.4.0
   tailwindcss: 4.3.5
   vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
-  vitest: 5.1.2
+  vitest: 5.1.1
   vite-plus: 1.8.0
-  "@vitest/coverage-v8": 5.1.2
+  "@vitest/coverage-v8": 5.1.1
 peerDependencyRules:
   allowAny:
-    - vite
     - vitest
   allowedVersions:
-    vite: "*"
     vitest: "*"
 minimumReleaseAgeExclude:
   - "@112ka/x"
+overrides:
+  vite@*: "catalog:"
+  vitest@*: "catalog:"
