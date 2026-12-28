@@ -1,7 +1,7 @@
 import type { WebGPURenderer } from "three/webgpu";
 import type { AbstractPostProcessing } from "./abstract-postporcessing";
 import type { RendererHostContext, SupportedRenderer } from "./types";
-import { EventDispatcher, TimestampQuery } from "three";
+import { EventDispatcher } from "three";
 
 export class RendererAdapter extends EventDispatcher {
   protected previousTime = 0;
@@ -41,7 +41,6 @@ export class RendererAdapter extends EventDispatcher {
       } else {
         renderer.render(scene, camera);
       }
-      renderer.resolveTimestampsAsync(TimestampQuery.RENDER);
     } else {
       this.renderer.render(scene, camera);
     }
