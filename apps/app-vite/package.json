@@ -16,8 +16,8 @@
   "dependencies": {
     "@112ka/x": "workspace:@112ka/x@*",
     "@base-ui/react": "1.10.0",
-    "@fontsource-variable/geist": "5.3.1",
-    "@fontsource-variable/noto-sans-jp": "5.3.2",
+    "@fontsource-variable/geist": "6.0.1",
+    "@fontsource-variable/noto-sans-jp": "6.0.0",
     "@react-router/fs-routes": "8.5.5",
     "@react-three/drei": "10.7.9",
     "@react-three/fiber": "9.8.2",
