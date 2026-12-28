@@ -32,6 +32,5 @@ export default defineConfig({
     ],
     dts: true,
     unbundle: true,
-    preserveModules: true,
   },
 });
